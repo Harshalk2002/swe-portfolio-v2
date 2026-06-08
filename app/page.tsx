@@ -395,24 +395,33 @@ export default function Home() {
                 date: "Aug 2024 – Dec 2025",
                 subcategories: [
                   {
-                    emoji: "🧠",
-                    name: "LLM Fine-Tuning & RAG Systems",
+                    emoji: "🤖",
+                    name: "AI / Applied ML",
                     bullets: [
-                      "Fine-tuned LLaMA-2, Mistral, and GPT-3.5 using LoRA/QLoRA on 50,000+ records, improving LLM accuracy from 36% to 77%",
-                      "Built production RAG systems with LangChain and Pinecone, reducing information retrieval latency by 70%",
-                      "Designed eval harnesses with LLM-as-judge and golden test sets, enabling automated regression checks before model deployment",
+                      "Architected AI-driven query systems using Vector Databases and RAG pipelines, enabling natural-language access to research data",
+                      "Owned end-to-end design, implementation, and validation of AI workflows with faculty researchers and graduate students",
+                      "Led prompt optimization strategies, improving LLM accuracy from 36% to 77% in production",
                     ],
-                    tech: "PyTorch, Hugging Face, LangChain, Pinecone, LoRA/QLoRA",
+                    tech: "LLM APIs, RAG Pipelines, Vector Databases, LangChain, Pinecone",
+                  },
+                  {
+                    emoji: "🧠",
+                    name: "Model Fine-Tuning & Evaluation",
+                    bullets: [
+                      "Fine-tuned LLaMA-2, Mistral, and GPT-3.5 with LoRA/QLoRA on 50,000+ records for domain-specific tasks",
+                      "Designed eval harnesses with LLM-as-judge and golden test sets, enabling automated regression checks before deployment",
+                      "Integrated training pipelines into CI/CD workflows for seamless model rollouts",
+                    ],
+                    tech: "PyTorch, Hugging Face, LoRA/QLoRA, MLflow",
                   },
                   {
                     emoji: "⚙️",
                     name: "Production ML Engineering",
                     bullets: [
-                      "Deployed FastAPI microservices serving PyTorch models at sub-100ms latency, processing 500+ daily inference requests",
-                      "Built end-to-end ML pipelines with cross-validation, feature engineering, and automated monitoring/alerting",
-                      "Containerized model serving with Docker for reproducible deployments across environments",
+                      "Deployed FastAPI microservices serving PyTorch models at sub-100ms latency, processing 500+ daily requests",
+                      "Built end-to-end ML pipelines with cross-validation, feature engineering, and automated monitoring",
                     ],
-                    tech: "FastAPI, PyTorch, Docker, AWS SageMaker, MLflow",
+                    tech: "FastAPI, PyTorch, Docker, AWS SageMaker",
                   },
                 ],
               },
@@ -421,27 +430,12 @@ export default function Home() {
                 role: "Software Engineer Intern",
                 location: "Dallas, TX",
                 date: "May 2025 – Aug 2025",
-                subcategories: [
-                  {
-                    emoji: "💻",
-                    name: "Backend Engineering & Data Infrastructure",
-                    bullets: [
-                      "Built scalable Python and SQL backend services processing data from 150+ fulfillment sites, improving system performance by 40%",
-                      "Automated real-time data pipelines, shifting refresh cadence to 4x daily and cutting decision latency by 80%",
-                      "Designed modular ETL services in Airflow with retry logic and failure alerting",
-                    ],
-                    tech: "Python, SQL, AWS Redshift, Airflow, Lambda",
-                  },
-                  {
-                    emoji: "🔄",
-                    name: "Production Operations & Agile Engineering",
-                    bullets: [
-                      "Participated in agile sprints, code reviews, and on-call rotation for production analytics services",
-                      "Integrated forecasting and anomaly detection models into operational backend services using Python",
-                      "Wrote unit and integration tests; contributed to CI/CD pipeline improvements",
-                    ],
-                    tech: "Git, CI/CD, Agile, Pytest",
-                  },
+                bullets: [
+                  "Contributed to high-scale backend Python and SQL services across a multi-module codebase serving 150+ fulfillment sites",
+                  "Led automation of real-time data pipelines, doubling refresh cadence to 4x daily and cutting decision latency by 80%",
+                  "Engineered modular ETL services in Airflow with retry logic, failure alerting, and test coverage",
+                  "Designed testing frameworks using Pytest, reducing pipeline failures across releases",
+                  "Participated in agile sprints, code reviews, and on-call rotation",
                 ],
               },
               {
@@ -449,27 +443,11 @@ export default function Home() {
                 role: "Software Engineer",
                 location: "Bengaluru, India",
                 date: "Jul 2023 – Jul 2024",
-                subcategories: [
-                  {
-                    emoji: "🛠️",
-                    name: "Backend Engineering & API Development",
-                    bullets: [
-                      "Built Python and SQL backend automation services across 80+ business units, improving system efficiency by 20%",
-                      "Designed REST APIs and ETL pipelines orchestrated with Airflow, reducing pipeline failures by 45%",
-                      "Engineered modular, reusable services with proper error handling and logging",
-                    ],
-                    tech: "Python, SQL, REST APIs, Airflow, PostgreSQL",
-                  },
-                  {
-                    emoji: "📈",
-                    name: "ML Engineering & Predictive Systems",
-                    bullets: [
-                      "Built demand forecasting models (PyTorch, XGBoost, ARIMA) for 80+ units, achieving 15% improvement in business opportunity identification",
-                      "Developed TensorFlow-based recommendation engine increasing cross-sell revenue by 25%",
-                      "Deployed ML models behind Python APIs for internal product team consumption",
-                    ],
-                    tech: "PyTorch, TensorFlow, XGBoost, ARIMA",
-                  },
+                bullets: [
+                  "Built backend automation services across 80+ business units, improving system efficiency by 20%",
+                  "Designed REST APIs and ETL pipelines orchestrated with Airflow, reducing pipeline failures by 45%",
+                  "Engineered demand forecasting models (PyTorch, XGBoost, ARIMA), achieving 15% lift in opportunity identification",
+                  "Developed TensorFlow-based recommendation engine driving 25% increase in cross-sell revenue",
                 ],
               },
             ].map((job, i) => (
@@ -496,29 +474,40 @@ export default function Home() {
                 </CardHeader>
                 <CardContent>
                   <div className="border-t border-black/10 my-0 mb-4" />
-                  <div className="space-y-6">
-                    {job.subcategories.map((sub, j) => (
-                      <div key={j}>
-                        <span className="inline-block bg-[#00DFFC] border-[3px] border-black px-4 py-2 font-bold text-sm shadow-[3px_3px_0px_#000] -rotate-1 mb-3">
-                          {sub.emoji} {sub.name}
-                        </span>
-                        <ul className="space-y-2 mt-2">
-                          {sub.bullets.map((bullet, k) => (
-                            <li key={k} className="flex items-start gap-2 text-sm leading-relaxed">
-                              <span className="text-[#FF1E8E] font-bold shrink-0 mt-0.5">▸</span>
-                              {bullet}
-                            </li>
-                          ))}
-                        </ul>
-                        <p className="text-xs font-bold mt-3">
-                          Tech Stack:{" "}
-                          <span className="font-[family-name:var(--font-jetbrains-mono)]">
-                            {sub.tech}
+                  {"subcategories" in job && job.subcategories ? (
+                    <div className="space-y-6">
+                      {job.subcategories.map((sub, j) => (
+                        <div key={j}>
+                          <span className="inline-block bg-[#00DFFC] border-[3px] border-black px-4 py-2 font-bold text-sm shadow-[3px_3px_0px_#000] -rotate-1 mb-3">
+                            {sub.emoji} {sub.name}
                           </span>
-                        </p>
-                      </div>
-                    ))}
-                  </div>
+                          <ul className="space-y-2 mt-2">
+                            {sub.bullets.map((bullet, k) => (
+                              <li key={k} className="flex items-start gap-2 text-sm leading-relaxed">
+                                <span className="text-[#FF1E8E] font-bold shrink-0 mt-0.5">▸</span>
+                                {bullet}
+                              </li>
+                            ))}
+                          </ul>
+                          <p className="text-xs font-bold mt-3">
+                            Tech Stack:{" "}
+                            <span className="font-[family-name:var(--font-jetbrains-mono)]">
+                              {sub.tech}
+                            </span>
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <ul className="space-y-2">
+                      {("bullets" in job ? job.bullets : []).map((bullet, k) => (
+                        <li key={k} className="flex items-start gap-2 text-sm leading-relaxed">
+                          <span className="text-[#FF1E8E] font-bold shrink-0 mt-0.5">▸</span>
+                          {bullet}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </CardContent>
               </NeoCard>
             ))}
