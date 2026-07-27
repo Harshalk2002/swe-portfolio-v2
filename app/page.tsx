@@ -389,18 +389,42 @@ export default function Home() {
                 ],
               },
               {
-                company: "Georgia State University",
-                role: "AI / Applied Engineer (Graduate Research Assistant)",
+                company: "Shepherd Center",
+                role: "Business Analyst",
                 location: "Atlanta, GA",
-                date: "Aug 2024 – Dec 2025",
+                date: "Aug 2025 – Dec 2025",
+                bullets: [
+                  "Built dashboards tracking how users moved through 5 service lines, reducing reporting cycles by 35% and surfacing where people dropped off",
+                  "Developed and deployed predictive models reaching 81% accuracy in flagging bottlenecks, improving operational efficiency by 12%",
+                  "Ran diagnostic analysis and communicated findings clearly to non-technical stakeholders",
+                ],
+              },
+              {
+                company: "Amazon",
+                role: "Software Engineer Intern",
+                location: "Dallas, TX",
+                date: "May 2025 – Aug 2025",
+                bullets: [
+                  "Contributed to high-scale backend Python and SQL services across a multi-module codebase serving 150+ fulfillment sites",
+                  "Led automation of real-time data pipelines, doubling refresh cadence to 4x daily and cutting decision latency by 80%",
+                  "Engineered modular ETL services in Airflow with retry logic, failure alerting, and test coverage",
+                  "Designed testing frameworks using Pytest, reducing pipeline failures across releases",
+                  "Participated in agile sprints, code reviews, and on-call rotation",
+                ],
+              },
+              {
+                company: "Better Business Bureau",
+                role: "Business Intelligence Engineer",
+                location: "Atlanta, GA",
+                date: "Aug 2024 – Dec 2024",
                 subcategories: [
                   {
                     emoji: "🤖",
                     name: "AI / Applied ML",
                     bullets: [
-                      "Architected AI-driven query systems using Vector Databases and RAG pipelines, enabling natural-language access to research data",
-                      "Owned end-to-end design, implementation, and validation of AI workflows with faculty researchers and graduate students",
-                      "Led prompt optimization strategies, improving LLM accuracy from 36% to 77% in production",
+                      "Analyzed behavioral and engagement data across 200M+ annual visits, building classification models reaching 81% accuracy to prioritize fixes",
+                      "Architected AI-driven query systems using Vector Databases and RAG pipelines, enabling natural-language access to organizational data",
+                      "Led prompt optimization strategies, improving LLM response quality from 36% to 77% in production",
                     ],
                     tech: "LLM APIs, RAG Pipelines, Vector Databases, LangChain, Pinecone",
                   },
@@ -423,19 +447,6 @@ export default function Home() {
                     ],
                     tech: "FastAPI, PyTorch, Docker, AWS SageMaker",
                   },
-                ],
-              },
-              {
-                company: "Amazon",
-                role: "Software Engineer Intern",
-                location: "Dallas, TX",
-                date: "May 2025 – Aug 2025",
-                bullets: [
-                  "Contributed to high-scale backend Python and SQL services across a multi-module codebase serving 150+ fulfillment sites",
-                  "Led automation of real-time data pipelines, doubling refresh cadence to 4x daily and cutting decision latency by 80%",
-                  "Engineered modular ETL services in Airflow with retry logic, failure alerting, and test coverage",
-                  "Designed testing frameworks using Pytest, reducing pipeline failures across releases",
-                  "Participated in agile sprints, code reviews, and on-call rotation",
                 ],
               },
               {
